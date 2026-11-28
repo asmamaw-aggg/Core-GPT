@@ -1,6 +1,6 @@
 # Core-GPT
 
-![CI](https://github.com/ASMAMAWABATEH/Core-GPT/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/asmamaw-aggg/Core-GPT/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 
 Core-GPT is a research-grade, from-scratch implementation of a GPT-style decoder-only Transformer in PyTorch. It is designed for clarity, correctness, and experimentation. The project uses only low-level PyTorch primitives and standard Python libraries.
